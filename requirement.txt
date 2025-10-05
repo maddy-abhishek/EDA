@@ -1,0 +1,9 @@
+pandas 
+numpy
+seaborn
+matplotlib
+openpyxl
+ipykernel
+yfinance
+scikit-learn
+flask
